@@ -1,5 +1,6 @@
 import json
 
+#Link to my Github repo: https://github.com/MatthewLau-pixel/Assignment3
 # This script is getting data from local data.json
 # (Fallback method due to API changes)
 # Students will still implement GBP and EUR retrieval using the same logic shown in showUsd().
