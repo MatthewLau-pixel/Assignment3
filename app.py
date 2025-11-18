@@ -30,9 +30,12 @@ def showUsd():
 
 
 def showGbp():
-    # Your code will go here, similar to showUsd()
-    # Remove 'pass' once you are done editing your code.
-    pass
+    """This function loads Bitcoin's current price in GBP from local JSON file."""
+    jsonResponse = fetch_prices()
+    time = jsonResponse["time"]["updated"]
+    code = jsonResponse["bpi"]["GBP"]["code"]
+    rate = jsonResponse["bpi"]["GBP"]["rate"]
+    print(time, code, rate)
 
 
 def showEuro():
