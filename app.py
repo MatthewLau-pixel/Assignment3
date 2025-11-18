@@ -30,7 +30,7 @@ def showUsd():
 
 
 def showGbp():
-    """This function loads Bitcoins current price in GBP"""
+    """This function loads Bitcoin's current price in GBP."""
     jsonResponse = fetch_prices()
     time = jsonResponse["time"]["updated"]
     code = jsonResponse["bpi"]["GBP"]["code"]
